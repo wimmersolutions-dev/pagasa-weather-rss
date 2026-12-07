@@ -9,8 +9,33 @@
             Daily weather information from PAGASA
         </description>
 
-        <lastBuildDate>Mon, 07 Dec 2026 05:42:25 +0000</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 22:35:18 +0000</lastBuildDate>
 
+        
+        <item>
+            <title>PAGASA Daily Weather - 4:00 AM, 08 December 2026</title>
+            <description>[SYNOPSIS]
+
+Easterlies affecting the country.
+
+
+[FORECAST WEATHER CONDITIONS]
+
+1. PLACE:
+Metro Manila and the rest of the country
+
+WEATHER CONDITION:
+Partly cloudy to cloudy skies with isolated rainshowers or thunderstorms
+
+CAUSED BY:
+Easterlies
+
+IMPACTS:
+Possible flash floods or landslides during severe thunderstorms</description>
+            <link>https://pagasa.dost.gov.ph/weather</link>
+            <guid isPermaLink="false">pagasa-2026-12-08-0400</guid>
+            <pubDate>Mon, 07 Dec 2026 20:00:00 +0000</pubDate>
+        </item>
         
         <item>
             <title>PAGASA Daily Weather - 4:00 AM, 07 December 2026</title>
@@ -268,67 +293,6 @@ Possible flash floods or landslides during severe thunderstorms</description>
             <link>https://pagasa.dost.gov.ph/weather</link>
             <guid isPermaLink="false">pagasa-2026-12-04-1600</guid>
             <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-        </item>
-        
-        <item>
-            <title>PAGASA Daily Weather - 4:00 AM, 04 December 2026</title>
-            <description>[SYNOPSIS]
-
-At 3:00 AM today, the Low Pressure Area (LPA) was estimated based on all available data over the coastal waters of Gutalac, Zamboanga del Norte (8.1°N, 122.0°E). It is embedded along the Intertropical Convergence Zone (ITCZ) affecting Visayas and Mindanao. Easterlies affecting the rest of the country.
-
-
-[FORECAST WEATHER CONDITIONS]
-
-1. PLACE:
-Negros Island Region, Central Visayas, Zamboanga Peninsula, Basilan, and Palawan
-
-WEATHER CONDITION:
-Cloudy skies with scattered rains and thunderstorms
-
-CAUSED BY:
-LPA
-
-IMPACTS:
-Possible flash floods or landslides due to moderate to heavy rains
-
-2. PLACE:
-The rest of Visayas and Mindanao
-
-WEATHER CONDITION:
-Cloudy skies with scattered rains and thunderstorms
-
-CAUSED BY:
-ITCZ
-
-IMPACTS:
-Possible flash floods or landslides due to moderate to heavy rains
-
-3. PLACE:
-Bicol Region, Cagayan, Isabela, Aurora, and Quezon
-
-WEATHER CONDITION:
-Cloudy skies with scattered rains and thunderstorms
-
-CAUSED BY:
-Easterlies
-
-IMPACTS:
-Possible flash floods or landslides due to moderate to at times heavy rains
-
-4. PLACE:
-Metro Manila and the rest of Luzon
-
-WEATHER CONDITION:
-Partly cloudy to cloudy skies with isolated rainshowers or thunderstorms
-
-CAUSED BY:
-Easterlies
-
-IMPACTS:
-Possible flash floods or landslides during severe thunderstorms</description>
-            <link>https://pagasa.dost.gov.ph/weather</link>
-            <guid isPermaLink="false">pagasa-2026-12-04-0400</guid>
-            <pubDate>Thu, 03 Dec 2026 20:00:00 +0000</pubDate>
         </item>
         
 
