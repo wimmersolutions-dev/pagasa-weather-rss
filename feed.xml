@@ -9,8 +9,57 @@
             Daily weather information from PAGASA
         </description>
 
-        <lastBuildDate>Fri, 11 Dec 2026 13:10:44 +0000</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 02:15:05 +0000</lastBuildDate>
 
+        
+        <item>
+            <title>PAGASA Daily Weather - 4:00 AM, 12 December 2026</title>
+            <description>[SYNOPSIS]
+
+Northeast Monsoon affecting Extreme Northern Luzon. Easterlies affecting the rest of the country.
+
+
+[FORECAST WEATHER CONDITIONS]
+
+1. PLACE:
+Batanes and Babuyan Islands
+
+WEATHER CONDITION:
+Cloudy skies with rains
+
+CAUSED BY:
+Northeast Monsoon
+
+IMPACTS:
+Possible flash floods or landslides due to moderate to at times heavy rains
+
+2. PLACE:
+Central Visayas, Leyte, Southern Leyte, Dinagat Islands, Surigao del Norte, Surigao del Sur, and Davao Oriental
+
+WEATHER CONDITION:
+Cloudy skies with scattered rains and thunderstorms
+
+CAUSED BY:
+Easterlies
+
+IMPACTS:
+Possible flash floods or landslides due to moderate to at times heavy rains
+
+3. PLACE:
+Metro Manila and the rest of the country
+
+WEATHER CONDITION:
+Partly cloudy to cloudy skies with isolated rainshowers or thunderstorms
+
+CAUSED BY:
+Easterlies
+
+IMPACTS:
+Possible flash floods or landslides during severe thunderstorms</description>
+            <link>https://pagasa.dost.gov.ph/weather</link>
+            <guid isPermaLink="false">pagasa-2026-12-12-0400</guid>
+            <pubDate>Fri, 11 Dec 2026 20:00:00 +0000</pubDate>
+        </item>
         
         <item>
             <title>PAGASA Daily Weather - 4:00 PM, 11 December 2026</title>
@@ -304,43 +353,6 @@ Possible flash floods or landslides during severe thunderstorms</description>
             <link>https://pagasa.dost.gov.ph/weather</link>
             <guid isPermaLink="false">pagasa-2026-12-09-0400</guid>
             <pubDate>Tue, 08 Dec 2026 20:00:00 +0000</pubDate>
-        </item>
-        
-        <item>
-            <title>PAGASA Daily Weather - 4:00 PM, 08 December 2026</title>
-            <description>[SYNOPSIS]
-
-Easterlies affecting the country.
-
-
-[FORECAST WEATHER CONDITIONS]
-
-1. PLACE:
-Eastern Samar, Southern Leyte, Dinagat Islands, Surigao del Norte, and Surigao del Sur
-
-WEATHER CONDITION:
-Cloudy skies with scattered rains and thunderstorms
-
-CAUSED BY:
-Easterlies
-
-IMPACTS:
-Possible flash floods or landslides due to moderate to at times heavy rains
-
-2. PLACE:
-Metro Manila and the rest of the country
-
-WEATHER CONDITION:
-Partly cloudy to cloudy skies with isolated rainshowers or thunderstorms
-
-CAUSED BY:
-Easterlies
-
-IMPACTS:
-Possible flash floods or landslides during severe thunderstorms</description>
-            <link>https://pagasa.dost.gov.ph/weather</link>
-            <guid isPermaLink="false">pagasa-2026-12-08-1600</guid>
-            <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
         </item>
         
 
