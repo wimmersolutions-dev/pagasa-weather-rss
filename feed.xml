@@ -9,8 +9,33 @@
             Daily weather information from PAGASA
         </description>
 
-        <lastBuildDate>Sun, 13 Dec 2026 00:58:01 +0000</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 11:11:12 +0000</lastBuildDate>
 
+        
+        <item>
+            <title>PAGASA Daily Weather - 4:00 PM, 13 December 2026</title>
+            <description>[SYNOPSIS]
+
+Easterlies affecting the country.
+
+
+[FORECAST WEATHER CONDITIONS]
+
+1. PLACE:
+Metro Manila and the rest of the country
+
+WEATHER CONDITION:
+Partly cloudy to cloudy skies with isolated rainshowers or thunderstorms
+
+CAUSED BY:
+Easterlies
+
+IMPACTS:
+Possible flash floods or landslides during severe thunderstorms</description>
+            <link>https://pagasa.dost.gov.ph/weather</link>
+            <guid isPermaLink="false">pagasa-2026-12-13-1600</guid>
+            <pubDate>Sun, 13 Dec 2026 08:00:00 +0000</pubDate>
+        </item>
         
         <item>
             <title>PAGASA Daily Weather - 4:00 AM, 13 December 2026</title>
@@ -316,55 +341,6 @@ Possible flash floods or landslides during severe thunderstorms</description>
             <link>https://pagasa.dost.gov.ph/weather</link>
             <guid isPermaLink="false">pagasa-2026-12-10-1600</guid>
             <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
-        </item>
-        
-        <item>
-            <title>PAGASA Daily Weather - 4:00 AM, 10 December 2026</title>
-            <description>[SYNOPSIS]
-
-Easterlies affecting the country.
-
-
-[FORECAST WEATHER CONDITIONS]
-
-1. PLACE:
-Batanes
-
-WEATHER CONDITION:
-Cloudy skies with light rains
-
-CAUSED BY:
-Northeast Monsoon
-
-IMPACTS:
-No significant impact
-
-2. PLACE:
-Eastern Visayas and Caraga
-
-WEATHER CONDITION:
-Cloudy skies with scattered rains and thunderstorms
-
-CAUSED BY:
-Easterlies
-
-IMPACTS:
-Possible flash floods or landslides due to moderate to at times heavy rains
-
-3. PLACE:
-Metro Manila and the rest of the country
-
-WEATHER CONDITION:
-Partly cloudy to cloudy skies with isolated rainshowers or thunderstorms
-
-CAUSED BY:
-Easterlies
-
-IMPACTS:
-Possible flash floods or landslides during severe thunderstorms</description>
-            <link>https://pagasa.dost.gov.ph/weather</link>
-            <guid isPermaLink="false">pagasa-2026-12-10-0400</guid>
-            <pubDate>Wed, 09 Dec 2026 20:00:00 +0000</pubDate>
         </item>
         
 
