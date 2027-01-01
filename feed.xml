@@ -9,8 +9,69 @@
             Daily weather information from PAGASA
         </description>
 
-        <lastBuildDate>Fri, 01 Jan 2027 04:56:23 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 17:09:42 +0000</lastBuildDate>
 
+        
+        <item>
+            <title>PAGASA Daily Weather - 4:00 PM, 01 January 2027</title>
+            <description>[SYNOPSIS]
+
+Northeast Monsoon affecting Northern and Central Luzon. Easterlies affecting the rest of the country.
+
+
+[FORECAST WEATHER CONDITIONS]
+
+1. PLACE:
+Cordillera Administrative Region, Cagayan Valley, Aurora, and Quezon
+
+WEATHER CONDITION:
+Cloudy skies with rains
+
+CAUSED BY:
+Northeast Monsoon
+
+IMPACTS:
+Possible flash floods or landslides due to moderate to at times heavy rains
+
+2. PLACE:
+Eastern Samar, Samar, Leyte, Southern Leyte, and Dinagat Islands
+
+WEATHER CONDITION:
+Cloudy skies with scattered rains and thunderstorms
+
+CAUSED BY:
+Easterlies
+
+IMPACTS:
+Possible flash floods or landslides due to moderate to at times heavy rains
+
+3. PLACE:
+Metro Manila, Ilocos Region, the rest of Central Luzon, and the rest of CALABARZON
+
+WEATHER CONDITION:
+Partly cloudy to cloudy skies with isolated light rains
+
+CAUSED BY:
+Northeast Monsoon
+
+IMPACTS:
+No significant impact
+
+4. PLACE:
+The rest of the country
+
+WEATHER CONDITION:
+Partly cloudy to cloudy skies with isolated rainshowers or thunderstorms
+
+CAUSED BY:
+Easterlies
+
+IMPACTS:
+Possible flash floods or landslides during severe thunderstorms</description>
+            <link>https://pagasa.dost.gov.ph/weather</link>
+            <guid isPermaLink="false">pagasa-2027-01-01-1600</guid>
+            <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+        </item>
         
         <item>
             <title>PAGASA Daily Weather - 4:00 AM, 01 January 2027</title>
@@ -232,67 +293,6 @@ Possible flash floods or landslides during severe thunderstorms</description>
             <link>https://pagasa.dost.gov.ph/weather</link>
             <guid isPermaLink="false">pagasa-2026-12-29-1600</guid>
             <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
-        </item>
-        
-        <item>
-            <title>PAGASA Daily Weather - 4:00 AM, 29 December 2026</title>
-            <description>[SYNOPSIS]
-
-Northeast Monsoon affecting Northern and Central Luzon. Easterlies affecting the rest of the country.
-
-
-[FORECAST WEATHER CONDITIONS]
-
-1. PLACE:
-Cagayan Valley, Apayao, and Aurora
-
-WEATHER CONDITION:
-Cloudy skies with rains
-
-CAUSED BY:
-Northeast Monsoon
-
-IMPACTS:
-Possible flash floods or landslides during moderate to at times heavy rains
-
-2. PLACE:
-Abra, Kalinga, and Mountain Province
-
-WEATHER CONDITION:
-Cloudy skies with light rains
-
-CAUSED BY:
-Northeast Monsoon
-
-IMPACTS:
-No significant impact
-
-3. PLACE:
-Ilocos Region, the rest of Cordillera Administrative Region, and the rest of Central Luzon
-
-WEATHER CONDITION:
-Partly cloudy to cloudy skies with isolated light rains
-
-CAUSED BY:
-Northeast Monsoon
-
-IMPACTS:
-No significant impact
-
-4. PLACE:
-Metro Manila and the rest of the country
-
-WEATHER CONDITION:
-Partly cloudy to cloudy skies with isolated rainshowers or thunderstorms
-
-CAUSED BY:
-Easterlies
-
-IMPACTS:
-Possible flash floods or landslides during severe thunderstorms</description>
-            <link>https://pagasa.dost.gov.ph/weather</link>
-            <guid isPermaLink="false">pagasa-2026-12-29-0400</guid>
-            <pubDate>Mon, 28 Dec 2026 20:00:00 +0000</pubDate>
         </item>
         
 
